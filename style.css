@@ -1,0 +1,306 @@
+@font-face {
+    font-family: roboto;
+    src: url(./fonts/RobotoMono-Regular.ttf);
+}
+@font-face {
+    font-family: midnight;
+    src: url(./fonts/midnight-sans-rd-12-semibold-trial.otf);
+}
+
+@font-face {
+    font-family: reckless;
+    src: url(./fonts/RecklessCondensedS-TRIAL-Book.woff);
+}
+@font-face {
+    font-family: figtree;
+    src: url(./fonts/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+main{
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    background-color: #fbf9eb;
+}
+header{
+    width: 100%;
+    text-align: center;
+    background-color: #2a2857;
+    color: white;
+    font-family: roboto;
+    font-weight: 600;
+    line-height: clamp(1.3rem, 1vw, 1.5rem);
+    padding: clamp(0.4rem, 0.5vw, 0.4rem);
+    font-size: clamp(0.8rem, 0.7vw, 0.5rem);
+    text-transform: uppercase;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+nav{
+    width: 95%;
+    padding: 0.5rem 1.5rem;
+    background-color: #fffefb;
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 1;
+    border-radius: clamp(0.8rem, 1vw, 1rem);
+    border: 1px solid #2a2857;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .nav-part1 a{
+    display: none;
+}
+nav i{
+    font-size: 2rem;
+    font-weight: 300;
+}
+nav .nav-part2{
+    width: 37%;
+}
+nav .nav-part2 img{
+    width: clamp(6rem, 3vw, 6rem);
+
+}
+.part3-icons{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+nav .nav-part3{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+nav .nav-part3 a{
+    display: none;
+}
+main .section-1{
+    width: 100%;
+    height: 100vh;
+    background-image: url(//www.twoleavestea.com/cdn/shop/files/ceremonial_sticks_mobile.webp?v=1786369588&width=1278);
+    background-position: 50% 20%;
+    background-size: 150%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 2rem 1.5rem;
+    background-color: #fbf9eb;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+.container span{
+    background-color:#bada55;
+    width: fit-content;
+    padding:0 0.5rem;
+    border: 1px solid #2a2857;
+    font-weight: 600;
+    font-family: midnight;
+    border-radius: 0.6rem;
+    text-transform: uppercase;
+    font-size: clamp(2.2rem, 2vw, 10vw);
+    transform: rotate(-5deg);
+}
+.container h1{
+    font-family: reckless;
+    font-size: clamp(7vh, 7.5vw, 5rem);
+    color: #fffefb;
+    font-weight: 400;
+}
+.container p{
+    font-family: figtree;
+    font-size: clamp(1rem, 2.4vw, 1.1rem);
+    font-weight: 500;
+    color: #fffefb;
+    width: 100%;
+    line-height: 1.5rem;
+}   
+.container .mymatcha{
+    font-weight: 600;
+}
+.container button{
+    width: clamp(100%, 100%, 20%);
+    border-radius: 2rem;
+    background-color: #2a2856;
+    padding: 0.9rem;
+    border: none;
+    color: #fffefb;
+}
+
+
+    /* FOR TABLET */
+
+
+@media (min-width:768px) {
+header{
+    width: 100%;
+    text-align: center;
+    background-color: #2a2857;
+    color: white;
+    font-family: roboto;
+    font-weight: 600;
+    text-transform: uppercase;
+    position: absolute;
+    top: 0;
+    left: 0;
+}    
+nav{
+    width: 95%;
+    background-color: #fffefb;
+    z-index: 1;
+    border-radius: clamp(0.8rem, 1vw, 1rem);
+    border: 1px solid #2a2857;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 8%;
+}
+main .section-1{
+    width: 100%;
+    height: 95vh;
+    background-image: url(//www.twoleavestea.com/cdn/shop/files/ceremonial_sticks_mobile.webp?v=1786369588&width=1278);
+    background-position: 50% 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 2rem 1.5rem;
+    background-color: #fbf9eb;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+.container p{
+    width: 55%;
+
+}
+.container .heading{
+    font-family: reckless;
+    color: #fffefb;
+    font-weight: 400;
+}
+}
+
+
+
+
+/* FOR LAPTOP */
+
+
+@media (min-width:1200px) {
+    header{
+    width: 100%;
+    text-align: center;
+    background-color: #2a2857;
+    color: white;
+    font-family: roboto;
+    font-weight: 600;
+    text-transform: uppercase;
+    position: absolute;
+    top: 0;
+    left: 0;
+}    
+nav{
+    width: 95%;
+    background-color: #fffefb;
+    z-index: 1;
+    border-radius: clamp(0.8rem, 1vw, 1rem);
+    border: 1px solid #2a2857;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 8%;
+}
+nav>i{
+    display: none;
+}
+nav .nav-part1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: reckless;
+    font-size: 1.5rem;
+    width: 20%;
+}
+nav .nav-part1 a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #201c1a;
+}
+nav .nav-part1 a>i{
+    font-size: 1rem;
+    padding: 0 1px;
+    background-color: #c0dbff;
+    border-radius: 50%;
+    border: 1px solid #2a2856;
+}
+nav .nav-part2{
+    width: 15%;
+    display: flex;
+    justify-content: end;
+}
+main .section-1{
+    width: 100%;
+    height: 90vh;
+    background-image: url(https://www.twoleavestea.com/cdn/shop/files/ceremonial_sticks.webp?v=1786369567&width=1280);
+    background-position: 0 50%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 2rem 1.5rem;
+    background-color: #fbf9eb;
+}
+nav .nav-part3 a{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    display: block;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: roboto;
+    color: #201c1a;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.container h1{
+    width:50%;
+}
+.container p{
+    width: 30%;
+}
+.container button{
+    width: fit-content;
+    padding: 1rem 5rem;
+    font-size: 1.2rem;
+}
+}
