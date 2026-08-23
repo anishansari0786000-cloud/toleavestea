@@ -28,17 +28,17 @@
 
             <nav
                 class="flex justify-between bg-[var(--white)] items-center p-2 w-11/12  left-1/2 top-3 -translate-x-1/2 rounded-xl border border-[var(--black)] absolute z-1 lg:px-5">
-                <div class="flex items-center gap-7">
+                <div class="flex items-center gap-7 relative">
                     <svg class="lg:hidden" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
                         fill="none" stroke="#000000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="3" y1="12" x2="21" y2="12"></line>
                         <line x1="3" y1="6" x2="21" y2="6"></line>
                         <line x1="3" y1="18" x2="21" y2="18"></line>
                     </svg>
-                    <a href="" class="capitalize font-[reckless] text-2xl hidden lg:inline-block">shop<i
-                            class="ri-arrow-down-s-line text-base border rounded-full bg-[#c0dbff] ml-2"></i></a>
-                    <a href="" class="capitalize font-[reckless] text-2xl hidden lg:inline-block">learn<i
-                            class="ri-arrow-down-s-line text-base border rounded-full bg-[#c0dbff] ml-2"></i></a>
+                    <a href="" class="group capitalize font-[reckless] text-2xl hidden lg:inline-block">shop<i
+                            class="ri-arrow-down-s-line text-base border rounded-full bg-[#c0dbff] ml-2 group-hover:bg-orange-300 transform group-hover:-rotate-180 px-1 transition-all ease-in-out duration-[0.3s] inline-block"></i></a>
+                    <a href="" class="group capitalize font-[reckless] text-2xl hidden lg:inline-block">learn<i
+                            class="ri-arrow-down-s-line text-base border rounded-full bg-[#c0dbff] ml-2 group-hover:bg-orange-300 transform group-hover:-rotate-180 px-1 transition-all ease-in-out duration-[0.3s] inline-block"></i></a>
                     <a href="" class="capitalize font-[reckless] text-2xl hidden lg:inline-block">reviews</a>
                 </div>
                 <div>
@@ -46,10 +46,15 @@
                         alt="">
                 </div>
                 <div class="flex gap-4 items-center">
-                    <a href="" class="uppercase font-[roboto] text-[0.8rem] hidden lg:inline-block">my account</a>
-                    <a href="" class="uppercase font-[roboto] text-[0.8rem] hidden lg:inline-block">cafe & wholesale
-                        partners</a>
-                    <a href="" class="uppercase font-[roboto] text-[0.8rem] hidden lg:inline-block">tea journal</a>
+                    <a href="" class="uppercase font-[roboto] text-[0.8rem] hidden lg:inline-block relative group"><span
+                            class="before:content-[''] before:absolute before:h-px before:bottom-0 before:w-0 before:bg-[var(--black)] group-hover:before:w-full before:transition-all duration-1 ease-[cubic-bezier(.5, 0, 0, 1)]">my
+                            account</span></a>
+                    <a href="" class="uppercase font-[roboto] text-[0.8rem] hidden lg:inline-block relative group"><span
+                            class="before:content-[''] before:absolute before:h-px before:bottom-0 before:w-0 before:bg-[var(--black)] group-hover:before:w-full before:transition-all duration-1 ease-[cubic-bezier(.5, 0, 0, 1)]">cafe
+                            & wholesale partners</span></a>
+                    <a href="" class="uppercase font-[roboto] text-[0.8rem] hidden lg:inline-block relative group"><span
+                            class="before:content-[''] before:absolute before:h-px before:bottom-0 before:w-0 before:bg-[var(--black)] group-hover:before:w-full before:transition-all duration-1 ease-[cubic-bezier(.5, 0, 0, 1)]">tea
+                            journal</span></a>
                     <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24" fill="none"
                         stroke="#000000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
                         <circle cx="11" cy="11" r="8"></circle>
@@ -69,7 +74,7 @@
                     slow, we
                     have matcha and matcha lattes for every ritual.</p>
                 <button
-                    class="bg-[var(--blue)] text-[var(--white)] lg:w-1/5 p-3 rounded-full border border-[var(--black)]">Shop
+                    class="bg-[var(--blue)] text-[var(--white)] lg:w-1/6 p-3 rounded-full font-medium border border-[var(--black)] hover:bg-[var(--white)] hover:text-[var(--black)] transition-all ease-in">Shop
                     Now</button>
             </div>
 
@@ -93,7 +98,7 @@
                         <div
                             class="group w-full h-85 bg-[#c1ee91] border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/organic_tropical_green_tea_sachet_featured.webp?v=1771579242&width=450.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover md:object-contain">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover md:object-contain">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span class="font-[midnight] bg-[var(--white)] px-2 rounded border text-xl ">TEA
                                     SACHETS</span>
@@ -115,7 +120,7 @@
                         <div
                             class="group w-full h-85 bg-[#c1ee91] border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/matcha-tin_featured.webp?v=1771589563&width=450.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover md:object-contain">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover md:object-contain">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] bg-[var(--white)] px-2 rounded border text-xl ">MATCHA</span>
@@ -137,7 +142,7 @@
                         <div
                             class="group w-full h-85 pt-10 bg-[#b0e8c1] border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/peppermint_naked_featured.webp?v=1771580547&width=450.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover md:object-contain">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover md:object-contain">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">naked
@@ -160,7 +165,7 @@
                         <div
                             class="group w-full h-85 bg-[#cce3ff] pt-10 border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/Naked_Tea.webp?v=1771401766&width=450.0"
-                                alt="" class=" md:object-contain group-active:scale-105 h-full w-full object-cover">
+                                alt="" class=" md:object-contain group-hover:scale-105 transition-all ease-in h-full w-full object-cover">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">naked
@@ -184,7 +189,7 @@
                         <div
                             class="group w-full h-85 bg-[#ffd884] pt-10 border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/bundle-herbal-tea-trio-featured-image.webp?v=1772174356&width=600.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover md:object-contain">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover md:object-contain">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">Gift
@@ -206,7 +211,7 @@
                         <div
                             class="group w-full h-85 bg-[#c1e4f8] pt-10 border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/Bamboo_Tea_Chest.webp?v=1772543139&width=600.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover md:object-contain">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover md:object-contain">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">Gift
@@ -229,7 +234,7 @@
                         <div
                             class="group w-full h-85 bg-[#c0e571] pt-10 border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/Latte_Mix.webp?v=1771386671&width=450.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">latte
@@ -252,7 +257,7 @@
                         <div
                             class="group w-full h-85 bg-[#ffcb96] pt-10 border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/Latte_Mix_b400f40c-730f-4122-9058-cfc4e5bf8faf.webp?v=1771389945&width=450.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">latte
@@ -275,7 +280,7 @@
                         <div
                             class="group w-full h-85 bg-[#ffd1b8] pt-10 border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/organic_high_mountain_chai_tea_sachet_featured.webp?v=1771578289&width=450.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover md:object-contain">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover md:object-contain">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">tea
@@ -298,7 +303,7 @@
                         <div
                             class="group w-full h-85 bg-[#aee0f9] pt-10 border rounded-xl p-3 relative flex flex-col items-end">
                             <img src="https://www.twoleavestea.com/cdn/shop/files/alpine_berry_naked_featured.webp?v=1771496640&width=450.0"
-                                alt="" class="group-active:scale-105 h-full w-full object-cover md:object-contain">
+                                alt="" class="group-hover:scale-105 transition-all ease-in h-full w-full object-cover md:object-contain">
                             <div class="flex items-center justify-between w-[90%] absolute top-5">
                                 <span
                                     class="font-[midnight] uppercase bg-[var(--white)] px-2 rounded border text-xl ">naked
@@ -320,7 +325,7 @@
                 </div>
                 <div class="flex justify-center">
                     <button
-                        class="bg-[var(--blue)] py-3 w-60 rounded-full text-[var(--white)] font-[figtree] active:scale-95">Explore
+                        class="bg-[var(--blue)] py-3 w-60 rounded-full text-[var(--white)] font-[figtree] hover:bg-[var(--white)] hover:text-[var(--black)] transition-all ease-in">Explore
                         All Teas</button>
                 </div>
             </div>
@@ -352,7 +357,7 @@
                                         alt="organig mountain high chai" class="w-18 h-18 object-cover  ">
                                 </div>
                                 <div class="flex items-center justify-between gap-4 p-3 leading-5">
-                                    <h5 class="font-[roboto] text-[var(--white)]">Organic Mountain high chai</h5>
+                                    <h5 class="font-[roboto] text-[var(--white)] uppercase text-sm">Organic Mountain high chai</h5>
                                     <button
                                         class="px-3 py-3 bg-[var(--white)] border rounded-full font-[figtree]">Shop</button>
                                 </div>
@@ -375,7 +380,7 @@
                                     alt="organig mountain high chai" class="w-18 h-18 object-cover">
                             </div>
                             <div class="flex items-center justify-between gap-4 p-3 leading-5">
-                                <h5 class="font-[roboto] text-[var(--black)]"> Organic Matcha Mint</h5>
+                                <h5 class="font-[roboto] text-[var(--black)]  uppercase text-sm"> Organic Matcha Mint</h5>
                                 <button
                                     class="px-3 py-3 bg-[var(--white)] border rounded-full font-[figtree]">Shop</button>
                             </div>
@@ -397,7 +402,7 @@
                                     alt="organig mountain high chai" class="w-18 h-18 object-cover">
                             </div>
                             <div class="flex items-center justify-between gap-4 p-3 leading-5">
-                                <h5 class="font-[roboto] text-[var(--black)]">Two Roots Golden Latte Mix</h5>
+                                <h5 class="font-[roboto] text-[var(--black)]  uppercase text-sm">Two Roots Golden Latte Mix</h5>
                                 <button
                                     class="px-3 py-3 bg-[var(--white)] border rounded-full font-[figtree]">Shop</button>
                             </div>
@@ -416,7 +421,7 @@
                                     alt="organig mountain high chai" class="w-18 h-18 object-cover">
                             </div>
                             <div class="flex items-center justify-between gap-4 p-3 leading-5">
-                                <h5 class="font-[roboto] text-[var(--black)] uppercase">Organic Tropical Green tea</h5>
+                                <h5 class="font-[roboto] text-[var(--black)]  uppercase text-sm">Organic Tropical Green tea</h5>
                                 <button
                                     class="px-3 py-3 bg-[var(--white)] border rounded-full font-[figtree]">Shop</button>
                             </div>
@@ -435,7 +440,7 @@
                                     alt="organig mountain high chai" class="w-18 h-18 object-cover">
                             </div>
                             <div class="flex items-center justify-between gap-4 p-3 leading-5">
-                                <h5 class="font-[roboto] text-[var(--black)] uppercase">Organic Mountain high chai</h5>
+                                <h5 class="font-[roboto] text-[var(--black)]  uppercase text-sm">jasmin petal</h5>
                                 <button
                                     class="px-3 py-3 bg-[var(--white)] border rounded-full font-[figtree]">Shop</button>
                             </div>
@@ -461,7 +466,7 @@
                     origins
                 </span>
                 <h1
-                    class="text-8xl text-center font-[midnight] text-[var(--white)] uppercase lg:text-[11rem] lg:leading-[10rem]">
+                    class="text-8xl text-center font-[midnight] text-[var(--white)] uppercase lg:text-[11rem] lg:leading-[10rem] lg:w-1/2">
                     born in colorado</h1>
                 <h3
                     class="font-[reckless] text-3xl text-center text-white w-75 md:w-80 font-medium lg:text-6xl lg:w-[90%] lg:leading-[5rem]">
@@ -495,7 +500,7 @@
                 </div>
 
                 <button
-                    class="bg-[var(--white)] text-[var(--black)] w-full py-3 border rounded-full text-xl lg:w-1/5">Our
+                    class="bg-[var(--white)] text-[var(--black)] w-full py-3 border border-black rounded-full text-xl lg:w-1/5 hover:hover:text-[var(--white)] hover:bg-[var(--blue)] transition-all ease-in">Our
                     Story</button>
                 <img src="https://www.twoleavestea.com/cdn/shop/files/From_farm_to_kettle_c340e18e-6549-4712-b2b1-b64a827e6338.svg?v=1773116502&width=300.0"
                     alt="" width="130" class="absolute -top-10 right-5">
@@ -503,7 +508,7 @@
         </section>
 
 
-        <section class="px-5 py-20">
+        <section class="px-5 lg:px-70 py-20">
             <div class="flex flex-col gap-7">
                 <div class="flex flex-col gap-5">
                     <span
@@ -578,7 +583,7 @@
                         thousands
                         of baristas every day.</p>
                     <button
-                        class="bg-[var(--white)] text-[var(--black)] w-full md:w-1/2 py-3 border rounded-full text-xl">Learn
+                        class="bg-[var(--white)] text-[var(--black)] w-full md:w-1/2 py-3 border border-black rounded-full text-xl hover:bg-[var(--blue)] hover:text-[var(--white)] transition-all ease-in">Learn
                         More</button>
                 </div>
             </div>
@@ -618,7 +623,7 @@
                                 sugar and
                                 Indian
                                 and African black teas to make for an indulgent and spicy sipping experience.</p>
-                            <button class="border w-50 py-3 rounded-full bg-[var(--white)]">Shop Now</button>
+                            <button class="border w-50 py-3 rounded-full bg-[var(--white)] hover:bg-[var(--blue)] hover:text-[var(--white)] transition-all ease-in">Shop Now</button>
                         </div>
                     </div>
                     <div
@@ -642,7 +647,7 @@
                                 a not too
                                 sweet, not too
                                 spicy, powdered latte mix meant for making tea lattes simple.</p>
-                            <button class="border w-50 py-3 rounded-full bg-[var(--white)]">Shop Now</button>
+                            <button class="border w-50 py-3 rounded-full bg-[var(--white)] hover:bg-[var(--blue)] hover:text-[var(--white)] transition-all ease-in">Shop Now</button>
                         </div>
                     </div>
                     <div
@@ -668,7 +673,7 @@
                                 of spice
                                 and sweetness for making golden lattes simple. Only 6 grams of sugar per serving makes
                                 this spicy and sweet treat totally satisfying.</p>
-                            <button class="border w-50 py-3 rounded-full bg-[var(--white)]">Shop Now</button>
+                            <button class="border w-50 py-3 rounded-full bg-[var(--white)] hover:bg-[var(--blue)] hover:text-[var(--white)] transition-all ease-in">Shop Now</button>
                         </div>
                     </div>
                 </div>
@@ -805,7 +810,7 @@
                 </div>
                 <div class="flex justify-center">
                     <button
-                        class="bg-[var(--blue)] text-[var(--white)] w-full md:w-1/2 py-3 border rounded-full text-[1.1rem] capitalize lg:w-1/5">explore
+                        class="bg-[var(--blue)] text-[var(--white)] w-full md:w-1/2 py-3 border rounded-full text-[1.1rem] capitalize lg:w-1/5 hover:bg-[var(--white)] hover:text-[var(--black)] transition-all ease-in">explore
                         the tea journal</button>
                 </div>
             </div>
@@ -826,7 +831,7 @@
                         people, places, and purpose behind every blend.
                     </p>
                     <button
-                        class="bg-[var(--white)] text-[var(--black)] w-60 md:w-[90%] py-3 border rounded-full text-xl lg:w-1/2">About
+                        class="bg-[var(--white)] text-[var(--black)] w-60 md:w-[90%] py-3 border rounded-full text-xl lg:w-1/2  hover:bg-[var(--blue)] hover:text-[var(--white)] transition-all ease-in border-black">About
                         Us</button>
                 </div>
             </div>
@@ -847,13 +852,13 @@
                             <input type="text" placeholder="name@gmail.com"
                                 class="border py-4 bg-[var(--white)] w-full placeholder:text-xl px-4 rounded-xl outline-none">
                             <button
-                                class="bg-[var(--blue)] text-[var(--white)] w-full py-3 rounded-full text-xl lg:w-60">submit</button>
+                                class="bg-[var(--blue)] text-[var(--white)] w-full py-3 rounded-full text-xl lg:w-60  hover:bg-orange-300 hover:text-[var(--black)] border-black border transition-all ease-in">submit</button>
                         </form>
                     </div>
                     <div class="pt-3">
-                        <i class="ri-facebook-circle-fill text-3xl p-2 rounded-full border "></i>
-                        <i class="ri-instagram-fill text-3xl p-2 rounded-full border "></i>
-                        <i class="ri-linkedin-box-fill text-3xl p-2 rounded-full border "></i>
+                        <i class="ri-facebook-circle-fill text-3xl px-2 py-1 rounded-full border hover:bg-[var(--white)] transition-all hover:scale-95 inline-block"></i>
+                        <i class="ri-instagram-fill text-3xl px-2 py-1 rounded-full border hover:bg-[var(--white)] transition-all hover:scale-95 inline-block"></i>
+                        <i class="ri-linkedin-box-fill text-3xl px-2 py-1 rounded-full border hover:bg-[var(--white)] transition-all hover:scale-95 inline-block"></i>
                     </div>
                 </div>
                 <div class="w-full min-h-50 bg-[var(--blue)] rounded-xl px-5">
@@ -889,16 +894,16 @@
                             <i class="ri-arrow-down-s-line bg-[#c0dbff] px-1 rounded-full text-xl "></i>
                         </div>
                     </div>
-                    <div class="lg:grid lg:grid-cols-6 lg:grid-rows-2 lg:gap-5 lg:p-5">
+                    <div class="lg:grid lg:grid-cols-6 lg:grid-rows-2 lg:gap-5 lg:p-5 md:hidden hidden">
                         <div class="lg:h-70">
                             <h5 class="lg:font-[reckless] lg:capitalize lg:text-[1.5rem] lg:text-[var(--white)]">Tea
                                 varities</h5>
                             <div class="lg:flex lg:flex-col">
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">Whole leaf tea
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]   hover:text-[var(--white)]">Whole leaf tea
                                     sachets</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">pure matcha</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">tea lattes</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">ice tea</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">pure matcha</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">tea lattes</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">ice tea</a>
                             </div>
                         </div>
                         <div class="lg:h-70">
@@ -906,17 +911,17 @@
                                 <h5 class="lg:font-[reckless] lg:capitalize lg:text-[1.7rem] lg:text-[var(--white)]">
                                     collections</h5>
                                 <div class="lg:flex lg:flex-col lg:leading-6">
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">matcha</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">chai</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">Oranic tea</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">naked tea
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">matcha</a>
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">chai</a>
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">Oranic tea</a>
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">naked tea
                                         schates</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">black tea</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">green tea</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">herbal tea</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">caffeine
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">black tea</a>
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">green tea</a>
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">herbal tea</a>
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">caffeine
                                         free</a>
-                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">gifts &
+                                    <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">gifts &
                                         samplers</a>
                                 </div>
                             </div>
@@ -925,10 +930,10 @@
                             <h5 class="lg:font-[reckless] lg:capitalize lg:text-[1.5rem] lg:text-[var(--white)]">lattes
                             </h5>
                             <div class="lg:flex lg:flex-col">
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">nice matcha</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">barista matcha</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">nice chai</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">two roots golden
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">nice matcha</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">barista matcha</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">nice chai</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">two roots golden
                                     latte</a>
                             </div>
                         </div>
@@ -936,10 +941,10 @@
                             <h5 class="lg:font-[reckless] lg:capitalize lg:text-[1.5rem] lg:text-[var(--white)]">learn
                             </h5>
                             <div class="lg:flex lg:flex-col">
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">our story</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">our spirit</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">FAQ</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">reviews</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">our story</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">our spirit</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">FAQ</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">reviews</a>
                             </div>
                         </div>
                         <div class="lg:h-70 lg:col-span-2">
@@ -947,37 +952,44 @@
                                 journal
                             </h5>
                             <div class="lg:flex lg:flex-col">
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">all articals</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">tea 101</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">recipes</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">sustainablity</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">all articals</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">tea 101</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">recipes</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">sustainablity</a>
                             </div>
                         </div>
                         <div class="lg:h-70">
                             <h5 class="lg:font-[reckless] lg:capitalize lg:text-[1.5rem] lg:text-[var(--white)]">Support
                             </h5>
                             <div class="lg:flex lg:flex-col">
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">contact</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">my account</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">loyay-Tea</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">shipping & returns</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">privacy policy</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">terms & conditions</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">contact</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">my account</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">loyay-Tea</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">shipping &
+                                    returns</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">privacy policy</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">terms &
+                                    conditions</a>
                             </div>
                         </div>
                         <div class="lg:h-70">
-                            <h5 class="lg:font-[reckless] lg:capitalize lg:text-[1.5rem] lg:text-[var(--white)]">cafe & wholesale partners
+                            <h5 class="lg:font-[reckless] lg:capitalize lg:text-[1.5rem] lg:text-[var(--white)]">cafe &
+                                wholesale partners
                             </h5>
                             <div class="lg:flex lg:flex-col">
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">cafe & wholesale partners</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">wholesale login</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">product and media files</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">display and starter kits</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">brew guide</a>
-                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f]">wholesale catalog</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">cafe & wholesale
+                                    partners</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">wholesale login</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">product and media
+                                    files</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">display and starter
+                                    kits</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">brew guide</a>
+                                <a href="" class="lg:capitalize lg:text-[1.1rem] lg:text-[#908e9f] hover:text-[var(--white)]">wholesale
+                                    catalog</a>
+                            </div>
                         </div>
                     </div>
-                </div>
         </footer>
 
         <section class="bg-[#c0dbff] -mt-1">
@@ -987,7 +999,7 @@
                         width="300">
                 </div>
                 <div
-                    class="w-full h-120 bg-[url(https://www.twoleavestea.com/cdn/shop/files/footer-extended_1.png?v=1771834074)] bg-cover bg-center flex flex-col justify-end items-center py-10">
+                    class="w-full h-70 lg:h-120 bg-[url(https://www.twoleavestea.com/cdn/shop/files/footer-extended_1.png?v=1771834074)] bg-cover bg-center flex flex-col justify-end items-center py-10">
                     <p class="uppercase text-sm font-[roboto] w-60 text-center">&copy; two leaves and a bud 2026 site by
                         manufacture</p>
                 </div>
